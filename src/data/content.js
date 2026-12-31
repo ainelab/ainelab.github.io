@@ -170,6 +170,7 @@ export const STATS = [
 export const NEWS = [
   { date: 'Dec 2026', tag: 'Outreach', text: 'Dr. Kumar served as a resource person for the 5-Day Faculty Development Program on Emerging Paradigms in Intelligent Computing at SSN College of Engineering, Chennai.' },
   { date: 'Dec 2026', tag: 'Invited talk', text: 'Dr. Kumar gave an invited talk, “Precision Neurology from Brain Signals”, at CARE Conference 2026, IIT Indore.' },
+  { date: 'Oct 2026', tag: 'Invited talk', text: 'Dr. Kumar gave an invited talk, “A parameter that wasn\'t there”, at the IEEE Workshop on AI and Computing in Healthcare, IIT Indore.' },
   { date: 'Aug 2026', tag: 'Publication', text: 'New paper on identifiability of spectral graph model parameters in clinical MEG published in IEEE Transactions on Biomedical Engineering.' },
   { date: 'Jul 2026', tag: 'Lab', text: 'AI-NE Lab established at IIT Indore within the Mehta Family School of Biosciences & Biomedical Engineering.' },
   { date: 'Jun 2026', tag: 'Publication', text: 'MEG-derived network control metrics for temporal lobe epilepsy accepted at Epilepsia.' },
@@ -205,6 +206,12 @@ export const PI = {
     ['Email', 'mailto:himanshu@iiti.ac.in'],
   ],
 };
+
+// Current lab members, shown on the People page below the PI.
+export const MEMBERS = [
+  { name: 'Prinshi Srivastava', role: 'Remote Intern', body: 'Third-year B.Tech student in Biotechnology, GCRG Group of Institutions (AKTU).' },
+  { name: 'Ritika Jain', role: 'Remote Intern', body: 'Second-year B.Tech student in Electronics and Communication Engineering, MANIT Bhopal.' },
+];
 
 export const OPENINGS = [
   { level: 'PhD', body: 'Fully engaged doctoral research in neural signal processing, epilepsy, or AI for neuroscience.' },

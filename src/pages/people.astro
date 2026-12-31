@@ -3,7 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
 import PhotoStrip from '../components/PhotoStrip.astro';
-import { PI, OPENINGS, MOMENTS } from '../data/content.js';
+import { PI, MEMBERS, OPENINGS, MOMENTS } from '../data/content.js';
 ---
 <Layout title="People · AI-NE Lab, IIT Indore">
   <Nav />
@@ -36,6 +36,22 @@ import { PI, OPENINGS, MOMENTS } from '../data/content.js';
             ))}
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEMBERS -->
+  <section class="border-b border-line">
+    <div class="mx-auto max-w-5xl px-5 py-6 sm:py-8">
+      <p class="mono text-xs tracking-[0.2em] uppercase text-brand mb-6">Interns</p>
+      <div class="grid gap-6 sm:grid-cols-2">
+        {MEMBERS.map((m) => (
+          <div>
+            <h2 class="font-serif text-lg font-semibold text-ink">{m.name}</h2>
+            <p class="text-sm text-brand-2">{m.role}</p>
+            <p class="mt-1.5 text-sm text-muted leading-relaxed">{m.body}</p>
+          </div>
+        ))}
       </div>
     </div>
   </section>
