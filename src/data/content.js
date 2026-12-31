@@ -92,6 +92,12 @@ export const PUBLICATIONS = [
     link: 'https://doi.org/10.1109/TBME.2026.3730069',
   },
   {
+    year: 2026, venue: 'IEEE EMBC 2026',
+    title: 'Transformer-Based End-to-End Localization of Seizure Onset Zones in Temporal Lobe Epilepsy from Stereo-Electroencephalography',
+    authors: 'Banappa HS, Kumar H, Seshadri NPG, Baek H, Alexopoulos A, Bulacio JC, Serletis D, Krishnan B',
+    link: 'https://doi.org/10.1109/EMBC60369.2026.11837551',
+  },
+  {
     year: 2026, venue: 'Biomedical Physics & Engineering Express',
     title: 'Subject-independent emotion recognition with EEG bispectral quadratic phase coupling features and explainable machine learning',
     authors: 'Kumar H, Ganapathy N, Puthankattil SD, Swaminathan R',
@@ -162,6 +168,8 @@ export const STATS = [
 
 // Dated updates, newest first. Seeded from recent publications & lab milestones; edit freely.
 export const NEWS = [
+  { date: 'Dec 2026', tag: 'Outreach', text: 'Dr. Kumar served as a resource person for the 5-Day Faculty Development Program on Emerging Paradigms in Intelligent Computing at SSN College of Engineering, Chennai.' },
+  { date: 'Dec 2026', tag: 'Invited talk', text: 'Dr. Kumar gave an invited talk, “Precision Neurology from Brain Signals”, at CARE Conference 2026, IIT Indore.' },
   { date: 'Aug 2026', tag: 'Publication', text: 'New paper on identifiability of spectral graph model parameters in clinical MEG published in IEEE Transactions on Biomedical Engineering.' },
   { date: 'Jul 2026', tag: 'Lab', text: 'AI-NE Lab established at IIT Indore within the Mehta Family School of Biosciences & Biomedical Engineering.' },
   { date: 'Jun 2026', tag: 'Publication', text: 'MEG-derived network control metrics for temporal lobe epilepsy accepted at Epilepsia.' },
@@ -214,6 +222,7 @@ export const TEACHING = [
 // PI photo strip on the People page, newest first. `file` is a name in src/assets/moments/;
 // `desc` is the sentence under the photo, `caption` the event line; `pos` (optional) is the CSS object-position for the crop.
 export const MOMENTS = [
+  { file: '2026-care-talk.jpg', pos: '50% 50%', desc: 'Dr. Kumar giving an invited talk, “Precision Neurology from Brain Signals”, on going from recordings to patient-specific measurements, models and decisions.', caption: 'CARE Conference 2026 · IIT Indore', alt: 'Himanshu Kumar on stage in front of the title slide “Precision Neurology from Brain Signals” at CARE Conference 2026' },
   { file: '2026-ieee-aich-talk.jpg', desc: 'Dr. Kumar giving an invited talk, “A parameter that wasn\'t there”, on what resting-state MEG can reveal about brain tissue in drug-resistant epilepsy.', caption: 'IEEE Workshop on AI and Computing in Healthcare · IIT Indore, 2026', alt: 'Himanshu Kumar speaking with a microphone in front of a slide on MRI, MEG and source-space spectra' },
   { file: '2026-cleveland-clinic.jpg', pos: '50% 45%', desc: 'Dr. Kumar at Cleveland Clinic during his postdoctoral fellowship at the Neurological Institute.', caption: 'Neurological Institute, Cleveland Clinic · Cleveland, USA', alt: 'Himanshu Kumar on the Cleveland Clinic main campus, with the reflecting pool and a clinic building behind him' },
   { file: '2026-assfn.jpg', pos: '50% 25%', desc: 'Dr. Kumar at the ASSFN Biennial Meeting, joining neurosurgeons and engineers working on stereotactic and functional neurosurgery.', caption: 'ASSFN Biennial Meeting · Cleveland, 2026', alt: 'Himanshu Kumar beside the ASSFN 2026 Biennial Meeting banner' },
